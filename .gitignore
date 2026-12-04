@@ -1,0 +1,23 @@
+# Build outputs
+build/
+sdl/build/
+fw/build/
+tools/icon-renderer/build/
+tools/icon-renderer/out/
+sdkconfig
+sdkconfig.old
+managed_components/
+**/dependencies.lock
+
+# Host binaries / runtime artefacts
+*.o
+*.a
+*.exe
+*.dll
+*.elf
+*.bin
+*.map
+sdl/dev.ddb
+sdl/ddt.cfg
+sdl/tmp_sd/
+/ddt.cfg

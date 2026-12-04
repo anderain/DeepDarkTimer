@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "DeepDarkTimer — e-ink developing timer",
+    "description": "Build darkroom film-development recipes and export them as dev.ddb for the DeepDarkTimer firmware on M5Stack PaperS3."
+  },
+  "nav": {
+    "overview": "Overview",
+    "editor": "Editor",
+    "theme": "Toggle colour theme",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "A darkroom timer that runs on e-ink",
+    "subtitle": "DeepDarkTimer is built for the M5Stack PaperS3, with countdowns for five developing steps, animation and sound alerts, and a tool on this page to create developing recipes in bulk.",
+    "ctaFirmware": "Get firmware",
+    "ctaGithub": "GitHub",
+    "ctaEditor": "Open the recipe editor",
+    "imageAlt": "DeepDarkTimer running on an M5Stack PaperS3 beside a developing tank"
+  },
+  "screens": {
+    "label": "Screens",
+    "title": "On the device",
+    "launcher": "Launcher",
+    "timer": "Countdown",
+    "recipeFilm": "Editing a recipe on PaperS3 1",
+    "recipeTime": "Editing a recipe on PaperS3 2"
+  },
+  "editor": {
+    "sectionLabel": "dev editor",
+    "title": "Your darkroom recipes",
+    "subtitle": "Add up to 20 recipes. Export them as dev.ddb and copy the file to the root of the PaperS3 SD card.",
+    "loading": "Loading editor…",
+    "empty": "No recipe selected. Add one to start.",
+    "recipes": "Recipes",
+    "newRecipe": "+ New recipe",
+    "duplicate": "Duplicate",
+    "remove": "Delete",
+    "limitReached": "20 recipes maximum",
+    "untitled": "Untitled",
+    "deleteConfirm": "Delete recipe {n}?",
+    "resetConfirm": "Reset every recipe to the default?",
+    "yes": "Yes",
+    "no": "Cancel",
+    "dismiss": "Dismiss",
+    "film": "Film",
+    "developer": "Developer",
+    "filmPlaceholder": "Fomapan R100",
+    "developerPlaceholder": "D76 (Stock)",
+    "nameHint": "Printable ASCII, 23 characters max.",
+    "nameInvalid": "Only printable ASCII, 23 characters max.",
+    "times": "Times",
+    "timeHint": "Minutes : seconds",
+    "develop": "Develop",
+    "stop": "Stop",
+    "fix": "Fix",
+    "washAid": "Wash Aid",
+    "wash": "Wash",
+    "minutes": "minutes",
+    "seconds": "seconds",
+    "export": "Export dev.ddb",
+    "import": "Import dev.ddb",
+    "reset": "Reset all",
+    "size": "{count} recipe · {bytes} bytes | {count} recipes · {bytes} bytes",
+    "invalid": "Fix the highlighted fields before exporting.",
+    "exported": "dev.ddb downloaded.",
+    "imported": "Imported {count} recipes.",
+    "saved": "Saved in this browser.",
+    "errorTooShort": "File is too small to be a dev.ddb file.",
+    "errorMagic": "Not a dev.ddb file — header mismatch.",
+    "errorCountFormat": "Recipe count field is malformed.",
+    "errorCountRange": "Recipe count must be 20 or fewer.",
+    "errorLength": "File length does not match its recipe count.",
+    "errorNameNotTerminated": "A name field is not NUL-terminated.",
+    "errorNameNotAscii": "A name contains non-ASCII bytes.",
+    "errorTimeFormat": "A time field is not four digits.",
+    "errorTimeRange": "A time has seconds outside 00–59."
+  },
+  "footer": {
+    "tagline": "An e-ink developing timer for M5Stack PaperS3.",
+    "local": "Everything runs in your browser. Nothing is uploaded.",
+    "copyright": "© 2026 Siberian MOE"
+  }
+}

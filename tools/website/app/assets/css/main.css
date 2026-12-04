@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* Color mode is a class on <html>, toggled by @nuxtjs/color-mode. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "DejaVu Sans Mono", ui-monospace, SFMono-Regular,
+    Menlo, Consolas, monospace;
+}
+
+/* Tokens flip with the theme; utilities resolve them at use time. */
+@theme inline {
+  --color-paper: var(--ddt-paper);
+  --color-paper-soft: var(--ddt-paper-soft);
+  --color-ink: var(--ddt-ink);
+  --color-ink-soft: var(--ddt-ink-soft);
+  --color-rule: var(--ddt-rule);
+}
+
+:root {
+  --ddt-paper: #ffffff;
+  --ddt-paper-soft: #f3f3f3;
+  --ddt-ink: #000000;
+  --ddt-ink-soft: #595959;
+  --ddt-rule: rgb(0 0 0 / 0.18);
+  color-scheme: light;
+}
+
+.dark {
+  --ddt-paper: #000000;
+  --ddt-paper-soft: #141414;
+  --ddt-ink: #ffffff;
+  --ddt-ink-soft: #a6a6a6;
+  --ddt-rule: rgb(255 255 255 / 0.3);
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ddt-ink);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--ddt-ink);
+    color: var(--ddt-paper);
+  }
+}
+
+/* 8px checkerboard, used for the logo mark and small accents. */
+@utility checker {
+  background-image: repeating-conic-gradient(
+    currentColor 0% 25%,
+    transparent 0% 50%
+  );
+  background-size: 8px 8px;
+}
+
+/* 3x logical-pixel grid, mirrors the panel's subpixel structure. */
+@utility pixel-grid {
+  background-image:
+    linear-gradient(to right, var(--ddt-rule) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--ddt-rule) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 border border-ink px-4 py-2 text-xs uppercase tracking-[0.18em];
+  }
+
+  .btn:hover:not(:disabled) {
+    @apply bg-ink text-paper;
+  }
+
+  .btn:disabled {
+    @apply cursor-not-allowed opacity-40;
+  }
+
+  .btn:disabled:hover {
+    @apply bg-transparent text-ink;
+  }
+
+  .btn-solid {
+    @apply bg-ink text-paper;
+  }
+
+  .btn-solid:hover:not(:disabled) {
+    @apply bg-paper text-ink;
+  }
+
+  .field {
+    @apply w-full border border-ink bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink-soft;
+  }
+
+  .field:focus {
+    @apply outline-none ring-2 ring-ink;
+  }
+
+  .field-invalid {
+    @apply border-dashed;
+  }
+
+  .label-xs {
+    @apply text-[11px] uppercase tracking-[0.22em] text-ink-soft;
+  }
+}

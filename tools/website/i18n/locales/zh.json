@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "DeepDarkTimer — 墨水屏冲洗计时器",
+    "description": "编写胶片冲洗配方并导出 dev.ddb——M5Stack PaperS3 上 DeepDarkTimer 固件读取的定长文件格式。"
+  },
+  "nav": {
+    "overview": "概览",
+    "editor": "编辑器",
+    "theme": "切换明暗主题",
+    "language": "语言"
+  },
+  "hero": {
+    "title": "墨水屏上的暗房计时器",
+    "subtitle": "DeepDarkTimer 专为 M5Stack PaperS3 设计，提供五个冲洗步骤的倒计时、动画与铃声提醒，并可在本页面的工具中批量创建冲洗参数。",
+    "ctaFirmware": "获取固件",
+    "ctaGithub": "GitHub",
+    "ctaEditor": "打开配方编辑器",
+    "imageAlt": "M5Stack PaperS3 上的 DeepDarkTimer 与冲洗罐"
+  },
+  "screens": {
+    "label": "界面",
+    "title": "实机界面",
+    "launcher": "启动器界面",
+    "timer": "倒计时界面",
+    "recipeFilm": "在 PaperS3 上编辑配方 1",
+    "recipeTime": "在 PaperS3 上编辑配方 2"
+  },
+  "editor": {
+    "sectionLabel": "配方编辑器",
+    "title": "你的暗房配方",
+    "subtitle": "最多可添加 20 条配方，导出为 dev.ddb 文件后，放入 PaperS3 SD 卡的根目录即可使用。",
+    "loading": "编辑器加载中…",
+    "empty": "尚未选择配方，新建一条开始。",
+    "recipes": "配方",
+    "newRecipe": "+ 新建配方",
+    "duplicate": "复制",
+    "remove": "删除",
+    "limitReached": "最多 20 条配方",
+    "untitled": "未命名",
+    "deleteConfirm": "删除第 {n} 条配方？",
+    "resetConfirm": "把所有配方恢复为默认值？",
+    "yes": "确认",
+    "no": "取消",
+    "dismiss": "关闭",
+    "film": "胶片",
+    "developer": "显影液",
+    "filmPlaceholder": "Fomapan R100",
+    "developerPlaceholder": "D76 (Stock)",
+    "nameHint": "仅可打印 ASCII，最多 23 个字符。",
+    "nameInvalid": "只能使用可打印 ASCII，最多 23 个字符。",
+    "times": "时间",
+    "timeHint": "分 : 秒",
+    "develop": "显影",
+    "stop": "停显",
+    "fix": "定影",
+    "washAid": "水洗促进",
+    "wash": "水洗",
+    "minutes": "分",
+    "seconds": "秒",
+    "export": "导出 dev.ddb",
+    "import": "导入 dev.ddb",
+    "reset": "全部重置",
+    "size": "{count} 条配方 · {bytes} 字节",
+    "invalid": "请先修正标红的字段再导出。",
+    "exported": "dev.ddb 已开始下载。",
+    "imported": "已导入 {count} 条配方。",
+    "saved": "已保存在本浏览器。",
+    "errorTooShort": "文件太小，不是 dev.ddb。",
+    "errorMagic": "文件头不匹配，不是 dev.ddb 文件。",
+    "errorCountFormat": "配方数量字段格式错误。",
+    "errorCountRange": "配方数量不能超过 20。",
+    "errorLength": "文件长度与配方数量不一致。",
+    "errorNameNotTerminated": "名称字段没有以 NUL 结尾。",
+    "errorNameNotAscii": "名称中包含非 ASCII 字节。",
+    "errorTimeFormat": "时间字段不是四位数字。",
+    "errorTimeRange": "时间字段的秒数不在 00–59 之间。"
+  },
+  "footer": {
+    "tagline": "面向 M5Stack PaperS3 的墨水屏冲洗计时器。",
+    "local": "全部在浏览器本地运行，不会上传任何内容。",
+    "copyright": "© 2026 Siberian MOE"
+  }
+}
