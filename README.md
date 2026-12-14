@@ -7,7 +7,7 @@
 DeepDarkTimer is an e-ink darkroom timer for the **M5Stack PaperS3** (ESP32-S3, 960 × 540 e-ink display).
 
 - Project Website: [deepdarktimer.siberian.moe](https://deepdarktimer.siberian.moe/)
-- Get firmware: [M5Burner](https://burner.m5stack.com/EQ67Y6)
+- Get firmware: [Release](https://github.com/anderain/DeepDarkTimer/releases) | [M5Burner](https://burner.m5stack.com/EQ67Y6)
 
 ## Usage
 
